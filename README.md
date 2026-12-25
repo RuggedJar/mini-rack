@@ -478,6 +478,7 @@ Here's a collection of cluster-related projects that may be a good test or start
   - [Pi Cluster](https://github.com/geerlingguy/pi-cluster) - Build a K3s cluster with 3 or more SBCs
   - [Pi Hosted](https://pi-hosted.com) - Docker and Portainer-based Pi hosting
   - [Top500 Benchmark](https://github.com/geerlingguy/top500-benchmark) - Benchmark your cluster with HPL (High Performance Linpack)
+  - [10-inch rack fit checker](https://gadgetfinder.org/mini-rack-fit-checker) - Check whether common mini PCs, NAS boxes, switches and UPSes fit popular 10" racks, with a source for each size and a CSV download
 
 ## <a name="license"></a>License
 
